@@ -1,12 +1,12 @@
 provider "google" {
-  project = "student-00254"
+  project = "student-00047"
   region  = "us-central1"
   zone    = "us-central1-a"
 }
 
 terraform {
   backend "gcs" {
-    bucket = "terraform-githubactions-integration1"
+    bucket = "aswin-demo-1"
     prefix = "terraform/state"
   }
 } 
